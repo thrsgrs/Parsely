@@ -1,0 +1,41 @@
+[
+  {
+    "id": "JS-809214",
+    "name": "Mark Santos",
+    "source": "JobStreet",
+    "job": "Senior Systems Analyst",
+    "birthday": "1993-11-12",
+    "address": "Quezon City, Metro Manila",
+    "workExperience": "Systems Analyst - TechVision Solutions (3 years)\nJunior Analyst - SoftWeb Corp (2 years)",
+    "school": "De La Salle University",
+    "collegeDegreeAndCourse": "BS in Computer Science",
+    "contactInfo": "mark.santos@email.com, +63 917 888 1234",
+    "dateAdded": "2026-06-15T10:30:00.000Z"
+  },
+  {
+    "id": "JS-301988",
+    "name": "Princess Ramos",
+    "source": "JobStreet",
+    "job": "UI/UX Designer",
+    "birthday": "1996-04-05",
+    "address": "BGC, Taguig, Metro Manila",
+    "workExperience": "Lead UI Designer - CreativeLab PH (2 years)\nUX Specialist - RetailGrowth (2.5 years)",
+    "school": "University of Santo Tomas",
+    "collegeDegreeAndCourse": "BFA in Advertising Arts",
+    "contactInfo": "princess.ramos@gmail.com, +63 919 234 5678",
+    "dateAdded": "2026-06-16T14:20:00.000Z"
+  },
+  {
+    "id": "JS-554109",
+    "name": "Alvin Gonzales",
+    "source": "JobStreet",
+    "job": "Full Stack Engineer",
+    "birthday": "1995-01-22",
+    "address": "Makati City, Metro Manila",
+    "workExperience": "Node.js Developer - DevPhilippine Inc (3 years)\nWeb Developer - Freelance (1 year)",
+    "school": "University of the Philippines Diliman",
+    "collegeDegreeAndCourse": "BS in Computer Engineering",
+    "contactInfo": "alvin.g@yahoo.com, +63 920 958 1102",
+    "dateAdded": "2026-06-17T09:15:00.000Z"
+  }
+]

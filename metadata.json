@@ -1,0 +1,6 @@
+{
+  "name": "Parsely",
+  "description": "A recruitment productivity tool to parse and aggregate candidate profiles from JobStreet directly into a structured dashboard with quick export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
